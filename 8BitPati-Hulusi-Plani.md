@@ -15,7 +15,7 @@ Hulusi, mahallenin her şeyi bildiğini sanan tatlı amcasının kedi hâlidir. 
 | Özellik | Tanım |
 |---|---|
 | Adı | Hulusi |
-| Türü | Orta yaşlı, tombulca tekir kedi |
+| Türü | Orta yaşlı, tombulca, siyah bir Scottish Fold; erkek |
 | Kişiliği | Komik, babacan, meraklı, sakar, cesur |
 | En büyük özelliği | Her şeye burnunu sokması ve her konuda bir fikri olması |
 | Zayıf noktası | Mama, demli çay ve öğle şekerlemesi |
@@ -34,11 +34,11 @@ Hulusi, mahallenin her şeyi bildiğini sanan tatlı amcasının kedi hâlidir. 
 | Parça | Hulusi'nin tasarımı |
 |---|---|
 | Vücut | Kısa bacaklı, yuvarlak göbekli, armut biçimli; yaklaşık 2,5 kafa boyunda |
-| Kürk | Sıcak kahverengi-turuncu tekir; göğüs, ağız çevresi ve pati uçları krem |
-| Yüz | Büyük kehribar gözler, kalın ve oynak kaşlar, pala bıyığı andıran gür beyaz bıyıklar |
-| Baş | Hafif yana yatık, kahverengi-gri ekose kasket; kulaklar iki yandan çıkar |
-| Kıyafet | Lacivert örgü yelek, altın renkli tek düğme |
-| Çanta | Çapraz asılan, kilim desenli küçük heybe |
+| Kürk | Baştan aşağı düz siyah, kısa ve peluş gibi sık; koyu sahnelerde okunması için mavi-gri kenar ışığı |
+| Yüz | Yusyuvarlak kafa, dolgun yanaklar, iri sarı gözler, kır kaşlar ve gümüş grisi pala bıyık |
+| Baş | Hafif yana yatık, kahverengi-gri ekose kasket; öne kıvrık küçük kulaklar iki yanda görünür |
+| Kıyafet | Hardal sarısı örgü yelek, pirinç tek düğme |
+| Çanta | Kilim desenli küçük heybe; askı sağ omuzda, heybe hep sol kalçada |
 | İmza eşya | Köstekli saat görünümlü **Keşif Pusulası** |
 | Duruş | İki ayak üzerinde, patiler arkada bağlı "mahalle teftişi" yürüyüşü |
 
@@ -46,7 +46,7 @@ Hulusi, mahallenin her şeyi bildiğini sanan tatlı amcasının kedi hâlidir. 
 
 ### İmza hareketler
 
-- **Meraklanınca:** Kulakları dikilir, kasketi hafifçe havalanır.
+- **Meraklanınca:** Kıvrık kulakları kıpırdar, kasketi hafifçe havalanır.
 - **Şaşırınca:** Gözleri büyür, bıyıkları iki yana açılır.
 - **Düşünürken:** Bıyığını burar, kuyruğu soru işareti gibi kıvrılır.
 - **Bir şey bulunca:** Göbeğini hoplatan küçük bir zıplama yapar.
@@ -72,9 +72,11 @@ Hulusi, mahallenin her şeyi bildiğini sanan tatlı amcasının kedi hâlidir. 
 | Yorulunca | "Tarih güzel de, bir çay molası şart!" |
 | Bölüm sonunda | "Bu macerayı da heybeye attık!" |
 
+![Hulusi karakter sayfası](Hulusi-Karakter-Siyah.png)
+
 ### Karakter görseli için hazır prompt
 
-> 2D cartoon character model sheet of Hulusi, a chubby middle-aged brown-orange tabby cat, pear-shaped body, about 2.5 heads tall, short legs, cream muzzle, chest and paw tips, big amber eyes, thick expressive eyebrows, bushy white mustache-like whiskers, tilted brown-grey plaid flat cap with ears showing, navy knitted vest with one gold button, small kilim-patterned crossbody bag, brass pocket-watch compass on a chain, standing upright. Front, side and back views, six facial expressions (happy, curious, surprised, embarrassed, sleepy, proud), consistent proportions, clean outlines, warm colors, plain cream background, modern 2D animation style, no text.
+> 2D cartoon character model sheet of Hulusi, a chubby middle-aged male solid black Scottish Fold cat, small ears folded forward and flat, very round head, full cheeks, large round bright yellow eyes, plush solid black coat with no stripes or white patches, soft blue-grey rim light, bushy grey eyebrows, big silver-grey handlebar mustache, about 2.5 heads tall, short legs, thick black tail, tilted brown-grey plaid flat cap with folded ears visible, mustard-yellow knitted vest with one brass button, kilim-patterned crossbody bag always on his left hip with the strap over his right shoulder, brass pocket-watch compass on a chain, standing upright. Front, side and back views, six facial expressions (happy, curious, surprised, embarrassed, sleepy, proud), consistent proportions, clean outlines, warm colors, plain cream background, modern 2D animation style, no text.
 
 ---
 
@@ -172,8 +174,10 @@ Görevlerin bilgisi gerçek, XP sistemi kurgudur.
 
 | Renk | Kullanım | Öneri kod |
 |---|---|---|
-| Hulusi tekiri | Karakter, vurgu | `#C9783A` |
-| Gece mavisi | Yelek, arka plan | `#1F2A4D` |
+| Hulusi siyahı | Karakter | `#1E1D21` |
+| Göz sarısı | Gözler, vurgu | `#F7CF3D` |
+| Hardal | Yelek | `#D39A2C` |
+| Gece mavisi | Arka plan | `#1F2A4D` |
 | Pusula altını | Pusula, XP, rozet | `#E0A92E` |
 | Macera yeşili | Görev tamamlandı | `#4F8A5B` |
 | Krem | Zemin, metin alanı | `#F6EBD6` |
