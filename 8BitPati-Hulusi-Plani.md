@@ -72,7 +72,7 @@ Hulusi, mahallenin her şeyi bildiğini sanan tatlı amcasının kedi hâlidir. 
 | Yorulunca | "Tarih güzel de, bir çay molası şart!" |
 | Bölüm sonunda | "Bu macerayı da heybeye attık!" |
 
-![Hulusi karakter sayfası](Hulusi-Karakter-Siyah.png)
+![Hulusi karakter sayfası](Hulusi-Karakter-Final-4K.png)
 
 ### Karakter görseli için hazır prompt
 
